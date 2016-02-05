@@ -28,3 +28,9 @@ Pomelo can be installed on a virtual machine in Microsoft Azure.
     #####Pomelo
 
         sudo npm install -g pomelo
+
+### How to open ports for your Pomelo application
+
+By default, Azure does not open any networking ports for your vm. You will need to look at your game-server/config/servers.json file to see what ports you need to open. For example, the [servers.json] (https://github.com/NetEase/treasures/blob/master/game-server/config/servers.json) config file for the Pomelo Treasures demo will need ports 3010, 3011 and 3014 opened on Azure. To open the ports using the Azure Portal, you will need to do the following:
+
+1. Click on your virtual machine in Virtual Machines list
