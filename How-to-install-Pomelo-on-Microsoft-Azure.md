@@ -33,6 +33,26 @@ Pomelo can be installed on a virtual machine in Microsoft Azure.
 
 By default, Azure does not open any networking ports for your vm. You will need to look at your game-server/config/servers.json file to see what ports you need to open. For example, the [servers.json] (https://github.com/NetEase/treasures/blob/master/game-server/config/servers.json) config file for the Pomelo Treasures demo will need ports 3010, 3011 and 3014 opened on Azure. To open the ports using the Azure Portal, you will need to do the following:
 
-1. Click on your virtual machine in Virtual Machines list
+1. Click on your virtual machine in Virtual Machines list and click on the Resource group link.
 
-[[https://github.com/stammen/pomelo/wiki/images/azure/azure-vm-port-1.png|alt=azure-vm-port-1]]
+    [[https://github.com/stammen/pomelo/wiki/images/azure/azure-vm-port-1.png|alt=vm resource group]]
+
+2. Click on the Network Security Group for your vm
+
+    [[https://github.com/stammen/pomelo/wiki/images/azure/azure-vm-port-2.png|alt=vm security group]]
+
+3. Click on the Inbound Security rules setting
+
+    [[https://github.com/stammen/pomelo/wiki/images/azure/azure-vm-port-3.png|alt=vm Inbound Security rules]]
+
+4. Click on the Add button
+
+    [[https://github.com/stammen/pomelo/wiki/images/azure/azure-vm-port-4.png|alt=vm Add button]]
+
+5. Add the tcp port settings for one of the connections in your servers.json config file. Press OK to save the port.
+
+    [[https://github.com/stammen/pomelo/wiki/images/azure/azure-vm-port-5.png|alt=vm Add port]]
+
+6. Repeat Step 5 for each port required by your Pomelo application. 
+
+You should now be able to connect to your Pomelo application running on Microsoft Azure. 
