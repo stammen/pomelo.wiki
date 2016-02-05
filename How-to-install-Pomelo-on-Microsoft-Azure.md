@@ -55,4 +55,5 @@ By default, Azure does not open any networking ports for your vm. You will need 
 
 6. Repeat Step 5 for each port required by your Pomelo application. 
 
+
 You should now be able to connect to your Pomelo application running on Microsoft Azure. 
