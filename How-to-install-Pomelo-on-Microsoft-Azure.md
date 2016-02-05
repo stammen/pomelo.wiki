@@ -8,7 +8,7 @@ Pomelo can be installed on a virtual machine in Microsoft Azure.
 3. [Create] (https://azure.microsoft.com/en-us/documentation/articles/virtual-machines-linux-tutorial-portal-rm/) a new Linux vm. This tutorial uses Ubuntu 14.04.
 4. After Azure has finished provisioning your new VM, ssh into the machine from the Command Prompt.
 
-    ssh username@ip address of vm
+        ssh username@ip address of vm
 
 5. You will need to install the following items:
 
